@@ -1,0 +1,9 @@
+BERNAL V2 - IMPULSO
+
+1. Abrir index.html para probar la maqueta en un dispositivo.
+2. Para conectar varios dispositivos: Cloudflare > Workers & Pages > Create application > Start with Hello World > Deploy > Edit code.
+3. Copiar todo el contenido de worker.js al editor y guardar/publicar.
+4. Crear una base D1 y agregarla en Bindings del Worker con nombre DB. Publicar los cambios si se solicita.
+5. Abrir la URL HTTPS del Worker, usar Vincular celular y abrir el enlace de la misma sala en el teléfono.
+
+Demo sin cobros reales, sin facturación fiscal ni autenticación de producción. Cámara y sincronización en dispositivos reales pendientes de comprobación. No usar datos reales.
